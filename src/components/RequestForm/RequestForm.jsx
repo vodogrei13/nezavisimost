@@ -1,6 +1,8 @@
+import { useId } from "react";
 import "./RequestForm.css";
 
 function RequestForm({ compact = false }) {
+  const dateId = useId();
   return (
     <form
       className={`request-form ${compact ? "compact" : ""}`}
@@ -21,8 +23,8 @@ function RequestForm({ compact = false }) {
           <input name="capacity" type="text" placeholder="Необходимая грузоподъёмность (т)" aria-label="Необходимая грузоподъёмность" />
           <input name="boom" type="text" placeholder="Необходимая стрела (м)" aria-label="Необходимая длина стрелы" />
           <input name="location" type="text" placeholder="Место работ" aria-label="Место работ" />
-          <label className="request-date-label" htmlFor="work-date">Дата работ</label>
-          <input id="work-date" name="workDate" type="date" aria-label="Дата работ" />
+          <label className="request-date-label" htmlFor={dateId}>Дата работ</label>
+          <input id={dateId} name="workDate" type="date" aria-label="Дата работ" />
         </>
       )}
       <button className="btn btn-primary" type="submit">

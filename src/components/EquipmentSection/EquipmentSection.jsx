@@ -28,12 +28,17 @@ export default function EquipmentSection() {
             </h2>
             <span className="accent-line" />
           </div>
-          <a className="btn btn-outline" href={sitePath('/services')}>
-            Смотреть всю технику
-          </a>
         </div>
         <div className="home-machine-grid">
-          {featured.map((m) => (
+          {featured.slice(0, 3).map((m) => (
+            <MachineCard key={m.slug} machine={m} onOrder={setSelected} />
+          ))}
+          <div className="home-equipment-link-row">
+            <a className="btn btn-outline home-equipment-link" href={sitePath('/services')}>
+              Смотреть всю технику <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          {featured.slice(3).map((m) => (
             <MachineCard key={m.slug} machine={m} onOrder={setSelected} />
           ))}
         </div>

@@ -1,1 +1,22 @@
-/* Styles for Contacts */
+/* Company contacts and legal details */
+.contacts-page .contacts-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 390px); align-items: start; }
+.contacts-page .company-contact-card { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
+.company-contact-card h2, .company-address { grid-column: 1 / -1; }
+.company-contact-card h2, .company-details h2 { margin: 0 0 12px; font-size: clamp(21px, 2.2vw, 28px); color: #1a1818; }
+.company-contact-card p { min-width: 0; overflow-wrap: anywhere; }
+.company-contact-card p a { color: #8D2434; font-weight: 600; text-decoration: none; }
+.company-contact-card p a:hover { text-decoration: underline; }
+.company-contact-card .company-map-link { margin-top: 12px; font-size: 14px; }
+.company-details { margin-top: 38px; padding: 28px; border: 1px solid #e1e6e9; border-radius: 12px; color: #1a1818; }
+.company-details > p { margin: 0 0 28px; line-height: 1.6; }
+.company-requisites { margin: 0; }
+.company-requisites > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 20px; padding: 15px 0; border-bottom: 1px solid #e1e6e9; }
+.company-requisites > div:last-child { border-bottom: 0; }
+.company-requisites dt { color: #606b72; }
+.company-requisites dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 850px) { .contacts-page .contacts-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 540px) {
+  .contacts-page .company-contact-card { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 20px; }
+  .company-details { padding: 18px; margin-top: 24px; }
+  .company-requisites > div { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+}

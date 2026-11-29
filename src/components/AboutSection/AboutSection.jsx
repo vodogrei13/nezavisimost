@@ -34,7 +34,7 @@ function AboutSection() {
               </div>
             ))}
           </div>
-          <a className="btn btn-outline" href={sitePath('/contacts')}>
+          <a className="btn btn-outline" href={sitePath('/about')}>
             Подробнее о компании
           </a>
         </div>

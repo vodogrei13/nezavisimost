@@ -31,13 +31,16 @@ function Header({ active = "home" }) {
               className={active === "services" ? "active" : ""}
               href={sitePath("/services")}
             >
-              Аренда / услуги
+              Аренда спецтехники
             </a>
             <a
               className={active === "gallery" ? "active" : ""}
               href={sitePath("/gallery")}
             >
               Галерея
+            </a>
+            <a className={active === "about" ? "active" : ""} href={sitePath("/about")} aria-current={active === "about" ? "page" : undefined}>
+              О компании
             </a>
             <a
               className={active === "contacts" ? "active" : ""}
@@ -46,8 +49,8 @@ function Header({ active = "home" }) {
               Контакты
             </a>
           </nav>
-          <a className="phone" href="tel:+79991234567">
-            +7 (999) 123-45-67
+          <a className="phone" href="tel:+79206537070">
+            +7 (920) 653-70-70
           </a>
           <button className="btn btn-primary header-btn" onClick={request}>
             Оставить заявку

@@ -1,3 +1,12 @@
 /* Styles for EquipmentSection */
 .home-machine-grid{margin-top:28px}.home-machine-grid .machine-visual{height:230px}
 @media(max-width:650px){.home-machine-grid .machine-visual{height:250px}}
+
+.home-machine-grid .home-equipment-link-row { grid-column:1 / -1; display:flex; justify-content:flex-end; }
+.home-equipment-link { display:inline-flex; align-items:center; gap:12px; }
+.home-equipment-link span { display:inline-block; transition:transform .22s ease; }
+.home-equipment-link:hover span,.home-equipment-link:focus-visible span { transform:translateX(5px); }
+@media(max-width:1100px) { .home-machine-grid .home-equipment-link-row { order:1; } }
+@media(max-width:720px) { .home-machine-grid .machine-visual { height:clamp(115px,26vw,205px); } }
+@media(prefers-reduced-motion:reduce) { .home-equipment-link span { transition:none; } }
+@media(max-width:1100px) { .home-machine-grid > :nth-child(n+6) { order:2; } }

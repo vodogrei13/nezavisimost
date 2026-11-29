@@ -1,4 +1,5 @@
 import './App.css'
+import About from './pages/About/About'
 import Home from './pages/Home/Home'
 import Services from './pages/Services/Services'
 import MachineDetail from './pages/Services/MachineDetail'
@@ -16,6 +17,7 @@ function App() {
     : pathname
   const path = relativePath.replace(/\/+$/, '') || '/'
 
+  if (path === '/about') return <About />
   if (path === '/gallery') return <Gallery />
   if (path.startsWith('/services/')) {
     const slug = path.split('/')[2]
