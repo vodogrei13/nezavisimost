@@ -1,9 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      const base = '%BASE_URL%';
+      const path = location.pathname.replace(/\/+$/, '') || '/';
+      if (path === (base.replace(/\/+$/, '') || '/')) {
+        const preload = document.createElement('link');
+        preload.rel = 'preload';
+        preload.as = 'image';
+        preload.href = base + (matchMedia('(max-width: 720px)').matches ? 'main-hero-block-mobile.webp' : 'main-hero-block.webp');
+        preload.setAttribute('fetchpriority', 'high');
+        document.head.appendChild(preload);
+      }
+    </script>
     <title>nzst</title>
   </head>
   <body>

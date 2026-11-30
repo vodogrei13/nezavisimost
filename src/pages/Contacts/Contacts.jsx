@@ -27,7 +27,7 @@ function Contacts() {
         <div className="contacts-grid">
           <section className="contact-card company-contact-card" aria-label="Контактные данные">
             <h2>Свяжитесь с нами</h2>
-            <div><span aria-hidden="true">☎</span><p><small>Телефон</small><a href="tel:+79206537070">+7 (920) 653-70-70</a></p></div>
+            <div><span aria-hidden="true">☎</span><p><small>Телефон</small><a href="tel:+79997993883">+7 999 799 38 83</a></p></div>
             <div><span aria-hidden="true">✉</span><p><small>Электронная почта</small><a href="mailto:gusev@nzst.ru">gusev@nzst.ru</a></p></div>
             <div className="company-address"><span aria-hidden="true">●</span><p><small>Юридический адрес</small><b>{address}</b><a className="company-map-link" href={mapUrl} target="_blank" rel="noopener noreferrer">Посмотреть на карте →</a></p></div>
           </section>

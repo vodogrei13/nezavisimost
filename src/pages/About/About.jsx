@@ -33,13 +33,13 @@ const projects = [
   {
     title: "Установка моста в Угличе",
     region: "Ярославская область",
-    image: "Uglich.png",
+    image: "Uglich.webp",
     text: "Участие в работах по установке моста в городе Углич в рамках государственного контракта.",
   },
   {
     title: "Работы на заводе в Архангельске",
     region: "Архангельская область",
-    image: "Arhangelsk.png",
+    image: "Arhangelsk.webp",
     text: "Выполнение работ на промышленном объекте в городе Архангельске в рамках государственного контракта.",
   },
 ];
@@ -72,7 +72,7 @@ function About() {
             </div>
             <div className="about-hero-art">
               <img
-                src={`${import.meta.env.BASE_URL}equipment/sany-stc1200t5.png`}
+                src={`${import.meta.env.BASE_URL}equipment/sany-stc1200t5.webp`}
                 alt="Автокран SANY из каталога техники"
               />
               <span>ООО «НЕЗАВИСИМОСТЬ»</span>
@@ -131,7 +131,7 @@ function About() {
                     <img
                       src={`${import.meta.env.BASE_URL}about/${project.image}`}
                       alt={project.title}
-                      loading="lazy"
+                      loading="lazy" decoding="async"
                     />
                   </figure>
                   <div>

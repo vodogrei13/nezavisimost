@@ -9,3 +9,4 @@
 .machine-modal input:focus{border-color:#8d2434}.machine-modal-submit{width:100%;border:0;border-radius:10px;background:#8d2434;color:#fff;font:inherit;font-weight:750;padding:15px;cursor:pointer}.machine-modal-submit:hover{background:#731b2a}
 .machine-modal small{color:#77828b;text-align:center;font-size:12px}.machine-modal-ready{display:grid;gap:14px}.machine-modal-ready p{margin:0}.machine-modal-summary{display:grid;gap:8px;padding:14px;background:#f3f6f8;border-radius:10px;font-size:14px}
 @media(max-width:500px){.machine-modal{padding:27px 21px}}
+.machine-modal{max-height:calc(100dvh - 40px);overflow-y:auto}

@@ -285,3 +285,7 @@
  .machine-card-actions .machine-order {min-width:0;max-width:100%;min-height:38px;padding:9px 10px;font-size:12px;}
 }
 @media(max-width:380px) { .machine-grid,.machine-alt-grid,.home-machine-grid {column-gap:8px;} .machine-card-body {padding:10px 7px;} }
+
+.machine-visual img.machine-photo { opacity: 0; transition: opacity .25s, transform .25s; }
+.machine-visual img.machine-photo.is-loaded { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .machine-visual img.machine-photo { transition: none; } }

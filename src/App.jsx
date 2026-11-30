@@ -1,16 +1,17 @@
+import { lazy, Suspense } from "react"
 import './App.css'
-import About from './pages/About/About'
+const About = lazy(() => import('./pages/About/About'))
 import Home from './pages/Home/Home'
-import Services from './pages/Services/Services'
-import MachineDetail from './pages/Services/MachineDetail'
+const Services = lazy(() => import('./pages/Services/Services'))
+const MachineDetail = lazy(() => import('./pages/Services/MachineDetail'))
 import { machines } from './data/equipment'
-import Contacts from './pages/Contacts/Contacts'
-import Gallery from './pages/Gallery/Gallery'
-import NotFound from './pages/NotFound/NotFound'
+const Contacts = lazy(() => import('./pages/Contacts/Contacts'))
+const Gallery = lazy(() => import('./pages/Gallery/Gallery'))
+const NotFound = lazy(() => import('./pages/NotFound/NotFound'))
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '')
 
-function App() {
+function Page() {
   const pathname = window.location.pathname
   const relativePath = base && (pathname === base || pathname.startsWith(base + '/'))
     ? pathname.slice(base.length) || '/'
@@ -31,4 +32,6 @@ function App() {
   return <NotFound />
 }
 
-export default App
+export default function App() {
+  return <Suspense fallback={<div role="status" style={{padding: 32}}>Загрузка страницы…</div>}><Page /></Suspense>
+}

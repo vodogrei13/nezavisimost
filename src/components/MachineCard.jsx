@@ -3,6 +3,7 @@ import { useState } from "react";
 import "./MachineCard.css";
 export function MachineImage({ machine, detail = false }) {
   const [missing, setMissing] = useState(false);
+  const [loaded, setLoaded] = useState(false);
   return (
     <div
       className={"machine-visual" + (detail ? " machine-visual-detail" : "")}
@@ -11,8 +12,14 @@ export function MachineImage({ machine, detail = false }) {
       {!missing ? (
         <img
           src={machine.image}
+          srcSet={!detail ? `${machine.mobileImage} 760w, ${machine.image} ${machine.imageWidth}w` : undefined}
+          sizes={!detail ? "(max-width: 720px) 55vw, (max-width: 1000px) 45vw, 420px" : undefined}
+          className={loaded ? "machine-photo is-loaded" : "machine-photo"}
+          onLoad={() => setLoaded(true)}
+          decoding="async"
+          fetchPriority={detail ? "high" : "low"}
           alt={machine.name}
-          loading="lazy"
+          loading={detail ? "eager" : "lazy"}
           onError={() => setMissing(true)}
         />
       ) : (

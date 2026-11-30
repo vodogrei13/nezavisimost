@@ -1,2 +1,5 @@
 .request-banner{min-height:250px}
-.banner-machine{background:url('../../assets/contact-image.png') center center/cover no-repeat}
+.banner-machine{position:relative;overflow:hidden;background-color:#101f29}
+
+.banner-machine img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.inline-form{grid-template-columns:repeat(2,minmax(0,1fr))}.inline-form .privacy-consent{grid-column:1/-1}@media(max-width:600px){.inline-form{grid-template-columns:1fr}}

@@ -5,6 +5,7 @@ import RequestForm from "../RequestForm/RequestForm";
 import "./Header.css";
 function Header({ active = "home" }) {
   const [modal, setModal] = useState(false);
+  const [menu,setMenu]=useState(false);
   const request = () => {
     if (
       window.location.pathname === sitePath("/") ||
@@ -20,7 +21,7 @@ function Header({ active = "home" }) {
       <header className="site-header">
         <div className="container header-inner">
           <Logo />
-          <nav className="main-nav">
+          <nav id="main-menu" className={`main-nav ${menu ? "menu-open" : ""}`}>
             <a
               className={active === "home" ? "active" : ""}
               href={sitePath("/")}
@@ -48,13 +49,13 @@ function Header({ active = "home" }) {
             >
               Контакты
             </a>
+          <a className="mobile-menu-phone" href="tel:+79997993883">+7 999 799 38 83</a>
           </nav>
-          <a className="phone" href="tel:+79206537070">
-            +7 (920) 653-70-70
-          </a>
           <button className="btn btn-primary header-btn" onClick={request}>
             Оставить заявку
           </button>
+          <div className="header-contacts"><a className="header-phone-link" href="tel:+79997993883" aria-label="Позвонить"><img src={`${import.meta.env.BASE_URL}icons/phone.png`} alt="" onError={e=>e.currentTarget.hidden=true}/><span>+7 999 799 38 83</span></a><a className="header-max-link" href="https://web.max.ru/119096413" aria-label="Написать в MAX"><img src={`${import.meta.env.BASE_URL}icons/max.svg`} alt="" onError={e=>e.currentTarget.hidden=true}/><span>MAX</span></a></div><button type="button" className="mobile-menu-toggle" aria-label={menu?"Закрыть меню":"Открыть меню"} aria-expanded={menu} aria-controls="main-menu" onClick={()=>setMenu(!menu)}><i/><i/><i/></button>
+
         </div>
       </header>
       {modal && (

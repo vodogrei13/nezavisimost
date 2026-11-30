@@ -478,7 +478,9 @@ export const machines = records.map(([slug,name,category,capacity]) => {
     boomLength,
     workingHeight,
     platformLoad,
-    image: `${import.meta.env.BASE_URL}equipment/${slug}.png`,
+    image: `${import.meta.env.BASE_URL}equipment/${slug}.webp`,
+    imageWidth: {"zoomlion-ztc600v": 1875, "liebherr-ltm-1100": 1721, "zoomlion-ztc300v": 1874, "zoomlion-ztc1000v": 1875, "ks-45717k-1r": 1536, "zoomlion-ztc250v": 1875, "ks-65721": 1774, "liebherr-ltm-1160": 1536, "sany-stc500t5": 1862, "sany-stc300t5": 1862, "sany-stc1200t5": 1904, "is-platform-1": 1536, "liebherr-ltm-1060": 1627, "terex-ac100-4l": 1536, "sany-stc250t5": 1862, "is-platform-2": 1774, "ks-54714-baz": 1774}[slug],
+    mobileImage: `${import.meta.env.BASE_URL}equipment/${slug}-mobile.webp`,
     specs
   };
   });

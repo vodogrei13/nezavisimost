@@ -38,7 +38,7 @@ function AboutSection() {
             Подробнее о компании
           </a>
         </div>
-        <div className="about-image" />
+        <div className="about-image"><img src={`${import.meta.env.BASE_URL}gallery/gallery-2.webp`} alt="" loading="lazy" decoding="async" /></div>
       </div>
     </section>
   );
