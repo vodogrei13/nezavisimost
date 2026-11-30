@@ -1,0 +1,7 @@
+.request-form .request-details {border:0;padding:0;margin:0;min-width:0;display:contents;}
+.request-form .request-details[hidden] {display:none!important;}
+.request-form .request-expand {margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:11px 12px;border:1px solid #8d243433;border-radius:8px;background:#f3f6f8;color:#8d2434;font:inherit;font-size:13px;font-weight:600;text-align:left;cursor:pointer;}
+.request-form .request-expand:hover {background:#fff;}
+.request-form .request-expand:focus-visible {outline:2px solid #8d2434;outline-offset:2px;}
+.request-form .request-expand span {font-size:21px;line-height:1;transition:transform .18s;}
+.request-form .request-expand span.is-open {transform:rotate(180deg);}

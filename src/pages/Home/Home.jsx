@@ -42,7 +42,7 @@ function Home() {
  <dialog ref={dialog} className="region-request-dialog" aria-label="Быстрый расчёт стоимости" onClick={(e) => { if (e.target === e.currentTarget) dialog.current.close() }}>
    <div className="region-request-content">
      <button type="button" className="region-request-close" aria-label="Закрыть" onClick={() => dialog.current.close()}>×</button>
-     <RequestForm />
+     <RequestForm hero source="regions" />
    </div>
  </dialog>
  <ContactBanner />

@@ -77,7 +77,7 @@ function Header({ active = "home" }) {
             >
               ×
             </button>
-            <RequestForm />
+            <RequestForm hero />
           </div>
         </div>
       )}
