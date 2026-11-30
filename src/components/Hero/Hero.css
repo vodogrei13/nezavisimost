@@ -18,7 +18,7 @@
 .hero-section .hero-grid {
   position: relative;
   z-index: 1;
-  grid-template-columns: minmax(0, 1fr) 370px;
+  grid-template-columns: minmax(0, 1fr) 390px;
   gap: 55px;
   padding-top: 76px;
 }
