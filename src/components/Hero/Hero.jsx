@@ -8,7 +8,7 @@ import './Hero.css'
 function Hero() {
  const modal=useRef(null);
   return (
-    <section className="hero-section">
+    <section className="hero-section hero-mobile-420">
         <div className="container hero-grid">
           <div className="hero-copy">
             
@@ -22,7 +22,7 @@ function Hero() {
             </div>
           </div>
           <div id="request"><RequestForm /></div>
-          <dialog ref={modal} className="region-request-dialog" onClick={e=>{if(e.target===modal.current)modal.current.close()}}><div className="region-request-content"><button type="button" className="region-request-close" aria-label="Закрыть" onClick={()=>modal.current.close()}>×</button><RequestForm/></div></dialog>
+          <dialog ref={modal} className="region-request-dialog" aria-label="Быстрый расчёт стоимости" onClick={e=>{if(e.target===modal.current)modal.current.close()}}><div className="region-request-content"><button type="button" className="region-request-close" aria-label="Закрыть" onClick={()=>modal.current.close()}>×</button><RequestForm/></div></dialog>
         </div>
         <div className="hero-machine" aria-hidden="true"></div>
       </section>
