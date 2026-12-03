@@ -1,0 +1,21 @@
+.nz-floating{position:fixed;right:24px;bottom:max(calc(24px + env(safe-area-inset-bottom,0px)),calc(var(--nz-cookie-offset,0px) + 12px));z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:inherit;max-width:calc(100vw - 32px)}
+.nz-floating button,.nz-floating a{font:inherit;cursor:pointer;text-decoration:none;box-sizing:border-box;display:flex;align-items:center;gap:10px;font-weight:650;line-height:1.25;border:0}
+.nz-floating svg,.nz-floating img,.nz-float-close svg{width:21px;height:21px;flex:none;object-fit:contain}
+.nz-floating img[hidden]{display:none}
+.nz-floating .nz-float-toggle,.nz-floating .nz-float-request{background:#8d2434;color:#fff;box-shadow:0 5px 18px #8d243430}
+.nz-floating .nz-float-toggle{border-radius:50px;padding:14px 20px;min-height:48px}
+.nz-floating .nz-float-up{width:44px;height:44px;justify-content:center;border-radius:50%;background:#fff;color:#101f29;box-shadow:0 4px 18px #101f2926;border:1px solid #e0e5e8}
+.nz-float-menu{width:235px;max-width:100%;padding:10px;display:grid;gap:7px;border:1px solid #e0e5e8;border-radius:16px;background:#fff;box-shadow:0 12px 36px #101f2926;box-sizing:border-box}
+.nz-float-menu a,.nz-float-menu button{width:100%;min-height:44px;padding:12px;border-radius:10px;background:#f3f6f8;color:#101f29;text-align:left;font-size:14px}
+.nz-floating .nz-float-toggle:hover,.nz-floating .nz-float-request:hover{background:#741b2a;color:#fff}
+.nz-float-menu a:hover,.nz-floating .nz-float-up:hover{background:#e8edf0;color:#8d2434}
+.nz-floating :focus-visible,.nz-float-close:focus-visible{outline:2px solid #8d2434;outline-offset:3px}
+.nz-float-dialog{position:fixed;inset:0;margin:auto;padding:0;border:0;border-radius:16px;width:min(440px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;background:#f3f6f8;color:#101f29;box-shadow:0 24px 80px #0005}
+.nz-float-dialog::backdrop{background:#101f29aa;backdrop-filter:blur(4px)}
+.nz-float-dialog-body{position:relative}
+.nz-float-dialog-body .request-form{padding:36px 24px 24px;background:#f3f6f8;color:#101f29;box-shadow:none}
+.nz-float-dialog-body .request-form h3,.nz-float-dialog-body .request-form p{color:#101f29}
+.nz-float-close{position:absolute;top:8px;right:8px;z-index:1;display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#101f29;cursor:pointer}
+body:has(.nz-float-dialog[open]){overflow:hidden}
+@media(max-width:720px){.nz-floating{right:12px;bottom:max(calc(12px + env(safe-area-inset-bottom,0px)),calc(var(--nz-cookie-offset,0px) + 8px));gap:8px}.nz-floating .nz-float-toggle{padding:11px 15px;min-height:44px;font-size:13px}.nz-floating .nz-float-up{width:40px;height:40px}.nz-float-dialog-body .request-form{padding:36px 16px 18px}}
+@media(max-height:500px){.nz-float-menu{max-height:35dvh;overflow:auto}}

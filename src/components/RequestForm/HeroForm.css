@@ -5,3 +5,13 @@
 .request-form .request-expand:focus-visible {outline:2px solid #8d2434;outline-offset:2px;}
 .request-form .request-expand span {font-size:21px;line-height:1;transition:transform .18s;}
 .request-form .request-expand span.is-open {transform:rotate(180deg);}
+
+/* Restore the original translucent light form on the main banner only. */
+.hero-section #request .request-form {background:rgba(243,246,248,.7);color:#101f29;border:none;padding:20px;box-shadow:0 15px 45px #101f2924;}
+.hero-section #request .request-form h3 {color:#101f29;}
+.hero-section #request .request-form p {color:#53616b;}
+.hero-section #request .request-form > small {color:#697781;}
+.hero-section #request .request-form input:not([type=checkbox]),.hero-section #request .request-form select,.hero-section #request .request-form textarea {border:1px solid #d7e0e5;}
+.hero-section #request .privacy-consent {color:#101f29;}
+.privacy-consent label > span {min-width:0;}
+.privacy-consent label .privacy-link {display:inline;color:inherit;text-decoration:underline;font:inherit;padding:0;margin:0;vertical-align:baseline;}

@@ -1,0 +1,45 @@
+.nz-cookie{position:fixed;z-index:1000;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(920px,calc(100% - 32px));box-sizing:border-box;display:flex;align-items:center;gap:22px;padding:18px 22px;background:#101f29;color:#f3f6f8;border:1px solid #ffffff24;border-radius:14px;box-shadow:0 8px 32px #101f2940}
+.nz-cookie p{margin:0;font-size:14px;line-height:1.55;color:#f3f6f8;flex:1}
+.nz-cookie .privacy-link{color:#fff;font-weight:600;display:inline;text-decoration:underline}
+.nz-cookie .nz-cookie-accept{flex-shrink:0;border:0;border-radius:8px;background:#8d2434;color:#fff;font:inherit;font-weight:600;padding:12px 24px;cursor:pointer}
+.nz-cookie .nz-cookie-accept:hover{background:#741b2a}
+@media(max-width:600px){.nz-cookie{bottom:calc(10px + env(safe-area-inset-bottom,0px));width:calc(100% - 20px);padding:14px 16px;gap:12px;flex-direction:column;align-items:stretch}.nz-cookie p{font-size:12px}.nz-cookie .nz-cookie-accept{width:100%;padding:10px}}
+
+.nz-policy-page{background:#f3f6f8;padding:36px 0 72px;color:#101f29;min-height:65vh}
+.nz-policy-crumb{font-size:13px;color:#65727b;margin-bottom:28px;line-height:1.5}
+.nz-policy-crumb a{color:#8d2434;text-decoration:none}
+.nz-policy-page .nz-policy-meta{font-size:13px;color:#65727b;margin:0 0 12px}
+.nz-policy-page h1{font-size:clamp(26px,3.2vw,42px);line-height:1.18;max-width:1000px;margin:0 0 36px;color:#101f29}
+.nz-policy-layout{display:grid;grid-template-columns:minmax(240px,310px) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.nz-policy-sidebar{position:sticky;top:100px;background:#fff;border:1px solid #e1e6e9;border-radius:14px;padding:22px;max-height:calc(100vh - 120px);overflow:auto}
+.nz-policy-menu-title{display:block;font-size:17px;margin-bottom:14px}
+.nz-policy-nav ol{margin:0;padding-left:22px;display:grid;gap:4px;font-size:14px;line-height:1.45}
+.nz-policy-nav a{display:block;color:#46535d;text-decoration:none;padding:8px 4px;border-radius:5px}
+.nz-policy-nav a:hover,.nz-policy-nav a:focus-visible{color:#8d2434;background:#f7e9ec}
+.nz-policy-toggle{display:none}
+.nz-policy-text{min-width:0;background:#fff;border:1px solid #e1e6e9;border-radius:14px;padding:clamp(22px,4vw,48px)}
+.nz-policy-text section{scroll-margin-top:110px;padding:0 0 28px;margin:0 0 28px;border-bottom:1px solid #e1e6e9}
+.nz-policy-text section:last-child{border:0;margin:0;padding:0}
+.nz-policy-text h2{font-size:clamp(19px,2vw,24px);line-height:1.3;color:#8d2434;margin:0 0 12px}
+.nz-policy-text p{font-size:16px;line-height:1.75;color:#46535d;margin:0 0 12px;overflow-wrap:anywhere}
+.nz-policy-text p:last-child{margin-bottom:0}
+.nz-policy-text a{color:#8d2434}
+@media(max-width:800px){.nz-policy-page{padding:24px 0 44px}.nz-policy-page h1{margin-bottom:22px}.nz-policy-layout{grid-template-columns:1fr;gap:16px}.nz-policy-sidebar{position:static;max-height:none;padding:14px 16px}.nz-policy-menu-title{display:none}.nz-policy-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;border:0;background:none;font:inherit;font-weight:700;color:#101f29;cursor:pointer;padding:4px 0}.nz-policy-nav{display:none}.nz-policy-nav.is-open{display:block;margin-top:12px}.nz-policy-text{padding:22px 18px}.nz-policy-text p{font-size:14px}.nz-policy-text section{scroll-margin-top:85px;padding-bottom:20px;margin-bottom:20px}}
+
+/* Readable policy typography */
+.nz-policy-text{padding:clamp(24px,4vw,52px)}
+.nz-policy-text section{padding-bottom:36px;margin-bottom:36px}
+.nz-policy-text h2{font-size:clamp(21px,2vw,26px);margin-bottom:18px;letter-spacing:-.015em}
+.nz-policy-text p,.nz-policy-text li{font-size:16px;line-height:1.8;color:#1a1818}
+.nz-policy-text p{margin:0 0 16px}
+.nz-policy-text ul{list-style:disc;padding-left:24px;margin:12px 0 22px}
+.nz-policy-text li{padding-left:5px;margin:0 0 8px}
+.nz-policy-text li::marker{color:#8d2434}
+.nz-policy-text strong{color:#101f29;font-weight:650}
+.nz-policy-nav a{padding:10px 6px}
+.nz-policy-contact{background:#f3f6f8;border:1px solid #e1e6e9;border-left:3px solid #8d2434;border-radius:10px;padding:24px;margin-top:20px}
+.nz-policy-contact h3{font-size:20px;margin:0 0 20px;color:#101f29}
+.nz-policy-contact dl{display:grid;grid-template-columns:145px minmax(0,1fr);gap:12px 20px;margin:0;font-size:15px;line-height:1.6}
+.nz-policy-contact dt{color:#53616b;font-weight:500}
+.nz-policy-contact dd{margin:0;color:#1a1818;overflow-wrap:anywhere}
+@media(max-width:800px){.nz-policy-text{padding:24px 18px}.nz-policy-text section{padding-bottom:26px;margin-bottom:26px}.nz-policy-text p,.nz-policy-text li{font-size:15px;line-height:1.7}.nz-policy-contact{padding:18px}.nz-policy-contact dl{grid-template-columns:1fr;gap:4px}.nz-policy-contact dd{margin-bottom:12px}.nz-policy-contact dd:last-child{margin-bottom:0}}
