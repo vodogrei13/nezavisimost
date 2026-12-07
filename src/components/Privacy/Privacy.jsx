@@ -85,6 +85,6 @@ export function CookieNotice() {
   if (!visible) return null
   return <aside className="nz-cookie" aria-label="Уведомление об использовании cookie">
     <p>Мы используем cookie и можем использовать сервисы аналитики для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с использованием cookie. <a className="privacy-link" href={sitePath('/privacy')}>Подробнее</a></p>
-    <button type="button" className="nz-cookie-accept" onClick={accept}>Понятно</button>
+    <button type="button" className="nz-cookie-accept" onClick={accept}>Принять</button>
   </aside>
 }
