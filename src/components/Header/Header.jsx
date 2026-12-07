@@ -11,9 +11,24 @@ function Header({ active = "home" }) {
       window.location.pathname === sitePath("/") ||
       window.location.pathname === sitePath("/").replace(/\/$/, "")
     ) {
-      document
-        .getElementById("request")
-        ?.scrollIntoView({ behavior: "smooth", block: "center" });
+      const target = document.getElementById("request");
+      const form = target?.querySelector(".request-form");
+      if (!form || !target.getClientRects().length) {
+        setModal(true);
+        return;
+      }
+      const rect = form.getBoundingClientRect();
+      const headerBottom = Math.max(0, document.querySelector(".site-header")?.getBoundingClientRect().bottom || 0);
+      const viewport = window.innerHeight;
+      const visible = Math.max(0, Math.min(rect.bottom, viewport) - Math.max(rect.top, headerBottom));
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (visible >= Math.min(rect.height, Math.max(0, viewport - headerBottom)) * 0.85 && visible > 0) {
+        form.classList.remove("request-attention");
+        void form.offsetWidth;
+        form.classList.add("request-attention");
+      } else {
+        target.scrollIntoView({ behavior: reduced ? "instant" : "smooth", block: "center" });
+      }
     } else setModal(true);
   };
   return (

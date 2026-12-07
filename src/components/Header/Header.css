@@ -27,3 +27,19 @@
   .site-header .header-phone-link:has(img[hidden])::after { content:'☎'; font-size:23px; }
   .site-header .header-contacts a { min-width:32px; min-height:36px; justify-content:center; }
 }
+
+/* One-shot attention cue for the visible hero request form. */
+.hero-section #request .request-form.request-attention {
+  animation: nz-request-attention 650ms ease-out 1;
+}
+@keyframes nz-request-attention {
+  0%, 100% { transform: scale(1); box-shadow: 0 15px 45px #101f2924; }
+  40% { transform: scale(1.018); box-shadow: 0 0 0 4px #8d243455, 0 15px 45px #101f2933; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-section #request .request-form.request-attention { animation-name: nz-request-attention-static; }
+  @keyframes nz-request-attention-static {
+    0%, 100% { outline: 2px solid transparent; }
+    40% { outline: 2px solid #8d2434; }
+  }
+}
