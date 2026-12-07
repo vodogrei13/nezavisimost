@@ -89,9 +89,6 @@
   .service-regions {
     padding: 36px 0;
   }
-  .service-regions-copy h2 br {
-    display: none;
-  }
   .service-regions-copy p {
     font-size: 15px;
   }
